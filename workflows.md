@@ -4,9 +4,9 @@
 
 [画廊](README.md)　[叙事长片](stories.md)　[片段对照](#compare)　[作者原词](#w-i12)　[编剧原词](#w-e1)　[官方变更](#tools)
 
-[Seedance 2.0 3](#legacy) · [Seedance 2.5 14](#v25) · [可灵 4.5 14](#kl) · [同一套素材，十种可灵拍法 10](#collection) · [Seedance 2.6 15](#v26) · [其他模型和多工具对照 12](#mix)
+[Seedance 2.0 3](#legacy) · [Seedance 2.5 14](#v25) · [可灵 4.5 14](#kl) · [AI 追光 · 可灵 10](#collection) · [Seedance 2.6 15](#v26) · [其他模型和多工具对照 12](#mix)
 
-每个编号对应一个来源入口。有单片、对照实验、厂商指南和工具文档。片长、花费和效果按来源标注。**作者原词**与**本库练习**分开，后者未做生成测试。
+每个编号对应一个来源入口。68 条中，AI 追光的四个专题共占 25 条（可灵 10、Seedance 3、C++ 机位 5、Muse 7）。其中包括教程与可选方案，未全部实跑。有单片、对照实验、厂商指南和工具文档。片长、花费和效果按来源标注。**作者原词**与**本库练习**分开，后者未做生成测试。
 
 <a id="legacy"></a>
 
@@ -183,7 +183,7 @@ Astra 设计和复查开场，Nano Banana 出图，Seedance 为三个方案各�
 
 Codex 里的 Astra 把一句梗拆成四幕，写开场构图、动作、音效和双语台词。高级选项把各幕首帧与角色设定图交给 Seedance 2.5，各拍 15 秒。
 
-中文说明、示例 episode.json 与 story.py 可交叉检查。默认是 Magi-2，样片没有逐幕标明使用哪款。文档提醒沿用上幕有声视频可能串台词。
+中文说明、示例 episode.json 与 story.py 可交叉检查。默认是 Magi-2，[四幕样片下载 · 约 56 MB](https://github.com/flowith-ai/viral-shorts-kit/releases/download/v0.1.0/fruit-drama-zh.mp4)没有逐幕标明使用哪款。文档提醒沿用上幕有声视频可能串台词。
 
 **Flowith 原始编剧词**　摘自 [Viral Shorts Kit 的 story.py](https://github.com/flowith-ai/viral-shorts-kit/blob/6187e888039748cf07ae586b9dc523b6e780a214/skills/fruit-drama/scripts/story.py#L17-L23)。按 [CC BY 4.0](https://github.com/flowith-ai/viral-shorts-kit/blob/6187e888039748cf07ae586b9dc523b6e780a214/LICENSE-CONTENT.md) 收录，移除 Python 外壳，末行填自己的故事前提。原文不指定唯一的视频模型。
 
@@ -271,7 +271,7 @@ Use Higgsfield plugin to create manga pages about a dancer fighting her own refl
 
 Seedream 做角色设定图，Astra 在 ChatGPT 里借助 Higgsfield MCP 规划四镜并写可灵提示词。先用 480p 看问题，再改第二稿和输出高清版。
 
-2026-12-18 频道简介及章节可核，05:24 分镜、07:50 评片、11:29 导出。简介有优惠推广。
+2026-12-18 频道简介及章节可核，[05:24 分镜](https://www.youtube.com/watch?v=9g4r-lHAFyc&t=324s)、[07:50 评片](https://www.youtube.com/watch?v=9g4r-lHAFyc&t=470s)、[11:29 导出](https://www.youtube.com/watch?v=9g4r-lHAFyc&t=689s)。简介有优惠推广。
 
 <a id="w-c10"></a>
 
@@ -397,7 +397,9 @@ X 原帖公开镜像含价格推广。仅有发帖人陈述，未给调用日志
 
 <a id="collection"></a>
 
-## 同一套素材，十种可灵拍法
+## AI 追光的 10 条可灵短片与 17 张参考图
+
+想比较同图换词，直接看末尾两版预告。作者明确说明它们共用首尾图。其余八条适合比较不同题材怎样准备参考图。
 
 <a id="w-c6"></a>
 
@@ -513,7 +515,7 @@ Astra 编剧写词，Nano Banana 配图，Higgsfield 内可灵生成。把同一
 
 故事围绕争夺最后一块饼干展开。Astra 用 C++ 画罐子滚下坡的轨迹，演示中修正遮满画面的关键帧，原画与预演一同交由 Seedance 补格间运动。
 
-2026-12-20 频道简介与章节可核。00:30 正片、04:21 改第 79 帧、07:55 预演对照、10:20 分工。Higgsfield 赞助。
+2026-12-20 频道简介与章节可核。[00:30 正片](https://www.youtube.com/watch?v=ZFNvjqAthKs&t=30s)、[04:21 改第 79 帧](https://www.youtube.com/watch?v=ZFNvjqAthKs&t=261s)、[07:55 预演对照](https://www.youtube.com/watch?v=ZFNvjqAthKs&t=475s)、[10:20 分工](https://www.youtube.com/watch?v=ZFNvjqAthKs&t=620s)。Higgsfield 赞助。
 
 **练习 · 让两个片段在同一帧接起来**　自拟指令。把自己的两段素材按前后顺序附上。
 

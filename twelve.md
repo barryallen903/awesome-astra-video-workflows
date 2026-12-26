@@ -2,9 +2,11 @@
 
 <a id="top"></a>
 
-# 離海十二步 · Peter Gostev
+# 離海十二步 · Twelve Steps from the Sea · Peter Gostev
 
 **GPT-6.3 Astra × C++ · 无对白 · 20 镜 · 02:02.75**
+
+只想试一镜？看[作者的夜市试渲步骤](https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/films/twelve-steps-from-the-sea/README.md#render-the-night-market)。第 09 镜只有 60 帧，24 fps 下就是 2.5 秒。先观察红伞穿过灯笼时能不能一眼跟住人物，再决定要不要渲染全片。
 
 九十岁的 Mei 拿着七岁画的地图回到香港。铁盒埋在离海十二步的大树下。八十三年过去，海岸线变了。**她该从哪儿迈出第一步？**
 

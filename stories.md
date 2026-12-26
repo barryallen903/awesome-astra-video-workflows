@@ -45,11 +45,19 @@
 
 <a id="wing"></a>
 
-## 抓住风 · 有 48 个镜头，为什么还得重剪？
+## 抓住风（風をつかむ） · 有 48 个镜头，为什么还得重剪？
 
 [▶ 02:55 · yatmita](https://www.youtube.com/watch?v=DJ4x4LyOIfg) · [分镜与重做记录（日文）](https://yatmita.com/labo/posts/ai-video-kamome-short)
 
-年轻海鸥屡次起飞失败，碰到一只翅膀受伤的老海鸥。全片的转折要靠一个动作说清楚。作者先把 48 个镜头串起来，发现关键场面不够有力，再交给 Astra 重排。最终是 **56 镜、13 句对白**。分镜与原画走 Codex，动态画面由 Google Flow 生成。
+年轻海鸥屡次起飞失败，碰到一只受过伤的老海鸥。全片的转折要靠一个动作说清楚。作者先把 48 个镜头串起来，发现关键场面不够有力，再交给 Astra 重排。最终是 **56 镜、13 句对白**。分镜与原画走 Codex，动态画面由 Google Flow 生成。
+
+**同一段素材可以用两次。** 对照[作者的逐条剪辑记录](https://yatmita.com/labo/posts/ai-video-kamome-short)，下表是单段素材自己的秒数。
+
+| 素材 | 留下哪一截 | 这刀改变了什么 |
+| --- | --- | --- |
+| 07 · 起飞 | 2.25–3 秒看脚在岩面打滑。开头 0–1 秒留到第三次尝试。 | 同一条给了观众一次失败和下一次蓄力。 |
+| 19 · 黄昏 | 开头一秒脚底变形，去掉。1–3.125 秒推进，隔两镜再接最后 0.875 秒。 | 两只海鸥坐着不动的尾巴，正好留给年轻海鸥消化那句回答。 |
+| 39 · 抬翅 | 只用前 1.625 秒，第一次抬起即停。 | 多放一次扑扇，观众会以为它已经起飞了。 |
 
 <details>
 <summary>看老海鸥怎么教它飞</summary>
@@ -303,17 +311,19 @@
 
 ## 可灵联动 · 同样是几分钟，人工做了哪些事？
 
+这 7 条也收在[可灵片单](https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/blob/main/stories.md#cn)。这里看创作者分工，另一边按故事与场面找片。
+
 | 作品 | 创作者 | 投稿时长 | 制作记录 |
 | --- | --- | ---: | --- |
 | [天敌抗战记 第一集](https://www.bilibili.com/video/BV1jtUpzAEKQ/) | 游戏老张 | 24:14 | 作者持续审片和反馈，专门提到了首尾帧限制。非商业同人。 |
-| [红线](https://www.bilibili.com/video/BV1RiSMzWE3a/) | 爱神北海 | 12:02 | 同一作者另一种题材。三小时是作者自述的制作时间，未公开连续生成记录。 |
+| [红线](https://www.bilibili.com/video/BV1RiSMzWE3a/) | 爱神北海 | 12:02 | 三小时是作者自述的制作时间，未公开连续生成记录。 |
 | [电锯人 第 77–79 话《打雪仗》](https://www.bilibili.com/video/BV1zZSPzXEKH/) | 虎哥Kino | 10:38 | 费用主要花在重做分镜、首尾帧和动作方向上。约一千元是作者这条片的自报。 |
 | [打雪仗 · NAMIsk 版](https://www.bilibili.com/video/BV1TsUHzjE4g/) | NAMIsk | 09:10 | 本人负责后期。和虎哥Kino 的版本来自两位作者，片长与制作条件都不同。 |
 | [西游动画短片](https://www.bilibili.com/video/BV1vvUVziEht/) | 爱神北海 | 08:07 | 两部片都由爱神北海发布，标注 GPT-6.3 与可灵 4.5 Preview。 |
 | [斗战胜佛](https://www.bilibili.com/video/BV1F3UtzJEwB/) | 陶冶AI | 07:53 | 作者标明 GPT-6.3 Astra 和可灵 4.5，并自报花了 10 小时。 |
 | [电锯人 第 75–76 话《枪之恶魔登场》](https://www.bilibili.com/video/BV1eKSAzzETG/) | Nous-Echo | 04:24 | Astra 管词、分镜和剪辑，有些镜头用 Topaz 放大，作者说额度消耗超出预期。 |
 
-只计有原始投稿的作品。《红线》和西游短片的作者只写 GPT-6.3，不据此补全具体型号。部分作品是同人创作，保留原作链接供研究。这里没有把后期放大、手剪或多段重做都归给同一个模型。
+只计有原始投稿的作品。爱神北海的《红线》、西游短片和虎哥Kino 的《打雪仗》只标 GPT-6.3，未注明 Astra。部分作品是同人创作，保留原作链接供研究。这里没有把后期放大、手剪或多段重做都归给同一个模型。
 
 <a id="other"></a>
 
