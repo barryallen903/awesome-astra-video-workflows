@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="zh-CN" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111213">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' https: data:; base-uri 'none'; form-action 'none'; connect-src 'self'; media-src https:">
+<title>Astra × Video · 视频提示词</title>
+<meta name="description" content="Astra × Video 视频提示词。看成片，按画面选镜头，一键复制提示词。">
+<meta property="og:title" content="Astra × Video · 视频提示词">
+<meta property="og:description" content="13 组视频提示词，保留作者原来的语言。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://barryallen903.github.io/awesome-astra-video-workflows/">
+<meta property="og:url" content="https://barryallen903.github.io/awesome-astra-video-workflows/">
+<meta property="og:image" content="https://camo.githubusercontent.com/e58f87c33e03b1ce31dd4c6893d82f4a8211c1fa20254774f819f1901a1342c7/68747470733a2f2f7062732e7477696d672e636f6d2f616d706c6966795f766964656f5f7468756d622f323133323436323639363837363339323434382f696d672f4f744c6156735f4143655f53576132572e6a7067">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="https://camo.githubusercontent.com/e58f87c33e03b1ce31dd4c6893d82f4a8211c1fa20254774f819f1901a1342c7/68747470733a2f2f7062732e7477696d672e636f6d2f616d706c6966795f766964656f5f7468756d622f323133323436323639363837363339323434382f696d672f4f744c6156735f4143655f53576132572e6a7067" referrerpolicy="no-referrer" fetchpriority="high">
+<link rel="preload" as="image" href="https://camo.githubusercontent.com/a4af5815f1882dfeebae7afdec6052df0cb649803e3f4a21fc8d22dbf2e8c2ee/68747470733a2f2f7062732e7477696d672e636f6d2f616d706c6966795f766964656f5f7468756d622f323133313632343238373037333431313037322f696d672f6542453873526b4d754a6a704f5275782e6a7067" referrerpolicy="no-referrer" fetchpriority="high">
+<link rel="preload" as="image" href="https://assets.motionvideo.xyz/motion/bdmarotta-0bba77/poster-34afc5b81c.jpg" referrerpolicy="no-referrer" fetchpriority="high" media="(min-width:661px)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23111213'/%3E%3Cpath fill='%23d4f876' d='M4 29V11h7v18zM15 8l21 12-21 12z'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#101112;--text:#f1f1ef;--muted:#a4a6a8;--edge:#2d3033;--hot:#d4f876;--mono:"SF Mono","Menlo","Consolas",monospace;--sans:"Avenir Next","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft Yahei",sans-serif}
+*{box-sizing:border-box}html{scrollbar-gutter:stable}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased}button,input,a{font:inherit;color:inherit;line-height:inherit}button{appearance:none;cursor:pointer;padding:0;border:0;background:none}a{text-decoration:none}a:hover,button:hover{color:var(--hot)}:focus-visible{outline:2px solid var(--hot);outline-offset:4px}svg{width:17px;height:17px;display:block;flex-shrink:0}button,a,input{touch-action:manipulation}h1,h2,p{margin:0}button,a{-webkit-tap-highlight-color:transparent}header,main,footer{width:min(1240px,91%);margin:auto}
+header{padding:36px 0 0;display:flex;align-items:center;gap:14px}h1{display:flex;align-items:center;gap:11px;line-height:1.13;font-size:clamp(19px,2.4vw,30px);font-weight:680;letter-spacing:-.055em;flex-wrap:wrap}h1 small{font-size:.7em;font-weight:550;letter-spacing:.02em}h1 svg{width:1.1em;height:1.1em;color:var(--hot)}.count{padding-top:5px;color:var(--muted);font:13px var(--mono);font-variant-numeric:tabular-nums}
+.gh{padding:9px 0 9px 4px;color:#c1c3c3}.gh svg{width:23px;height:23px}.query{margin-left:auto;display:flex;align-items:center;gap:8px;width:min(25vw,235px);border-radius:7px;padding:8px 10px;background:#1c1e20;color:var(--muted);border:1px solid var(--edge)}.query input{padding:0;margin:0;outline:0;flex:1;background:none;border:0;color:var(--text);min-width:0;font-size:14px}.query:focus-within{border-color:var(--hot)}.query input::placeholder{color:#a3a6a8}
+nav{margin:18px 0 23px;border-bottom:1px solid var(--edge);display:flex;align-items:center;gap:clamp(17px,1.9vw,28px);overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav button{color:#acafb3;white-space:nowrap;padding:11px 0 13px;position:relative;font-size:14px}nav button[aria-pressed=true]{color:var(--hot);font-weight:560}nav button[aria-pressed=true]::after{content:"";position:absolute;left:0;bottom:0;right:0;height:2px;background:var(--hot)}
+#wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 19px}article{min-width:0;position:relative;align-self:start}article .frame{display:block;position:relative;aspect-ratio:16/9;background:#1c1e21;isolation:isolate;overflow:hidden;border-radius:7px;cursor:pointer;width:100%;border:1px solid #ffffff0d}img{object-fit:cover;display:block;width:100%;height:100%}article .frame img{position:absolute;inset:0;transition:transform .22s}img.narrow{object-fit:contain;background:#090a0b}.cover{position:absolute;inset:0;display:grid;place-items:center;color:#9b9fa0;font-size:14px;padding:10px;z-index:-1}article .frame:hover img{transform:scale(1.025)}.play{display:inline-flex;align-items:center;gap:5px;color:white;background:#080a10ca;border:1px solid #ffffff28;box-shadow:0 1px 3px #0001;font:12px/1.2 var(--mono);padding:6px 8px;border-radius:4px;position:absolute;left:11px;bottom:10px;z-index:1}.play svg{width:12px;height:12px}.play:hover{background:#090a0c;color:var(--hot)}.media{position:relative}.info{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px}.label{min-width:0;flex:1}.name{display:block;text-align:left;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px;font-weight:600}.by{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:2px;font-size:12.5px;color:var(--muted);letter-spacing:.005em}.by a{font-family:var(--sans);font-variant-numeric:tabular-nums}.by span:before{content:" · ";color:#757a7f}
+.copy{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:35px;min-width:75px;padding:6px 11px;border:1px solid #41454a;border-radius:6px;flex-shrink:0;white-space:nowrap;color:#e5e8e8;background:#1a1c1e;font-size:13px;font-weight:550;transition:background .13s,border-color .13s,color .13s}.copy:hover,.copy.done,dialog .copy{color:#101112;background:var(--hot);border-color:var(--hot)}.copy svg{width:15px;height:15px}dialog .copy:hover{background:#edffb7}.copy.done{padding:6px 8px}
+#blank{text-align:center;padding:14vh 15px;color:var(--muted)}#reset{display:block;border-bottom:1px solid #9d9fa1;margin:15px auto}footer{margin-top:44px;padding:22px 0 38px;border-top:1px solid var(--edge);display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}.words{padding:18px 17px 20px;border-top:1px solid var(--edge);background:#181a1c;border-radius:6px}.words .info{padding-top:0}.words p{color:#c7c9ca;font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:18px}
+dialog{width:min(790px,93vw);padding:0;color:var(--text);border:1px solid #3d4144;border-radius:12px;background:#181a1c;box-shadow:0 28px 90px #0009;max-height:90vh;max-height:90dvh;margin:auto;overflow:hidden}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#060708cb;backdrop-filter:blur(4px)}body:has(dialog[open]){overflow:hidden}.head{display:flex;gap:12px;align-items:center;padding:20px 22px;flex-shrink:0;border-bottom:1px solid var(--edge)}.head .label{flex:1;min-width:0}.head h2{font-size:19px;font-weight:620;letter-spacing:-.012em}.head .by{margin-top:5px;white-space:normal;overflow-wrap:anywhere}.head .by a{text-decoration:underline;text-underline-offset:3px}.x{display:grid;place-items:center;width:32px;height:34px;flex-shrink:0}.x svg{width:22px;height:22px}#body{overflow:auto;overscroll-behavior:contain;min-height:100px;scrollbar-color:#55585b #181a1c;padding:18px 22px 26px}#sample{display:block;background:#0b0c0d;position:relative;overflow:hidden;border-radius:5px;margin-bottom:18px}#sample img{object-fit:contain;max-height:28vh;max-height:28dvh}.playBig{display:flex;align-items:center;gap:5px;position:absolute;bottom:10px;left:12px;padding:5px 9px;border-radius:5px;background:#000c;color:#fff;font-size:13px}.input-note{margin-bottom:12px;color:#c3c7c8;font-size:14px}.part{display:flex;align-items:center;gap:12px;justify-content:space-between;margin:22px 0 10px;color:#d6d8db}.part .copy{background:#252829;border-color:#424449;color:var(--text)}.part .copy:hover,.part .copy.done{background:var(--hot);color:#101112}
+pre{font:14px/1.75 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;margin:0;tab-size:2;color:#e5e6e7;user-select:text;unicode-bidi:plaintext}.notice{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#eff0ec;color:#141414;border-radius:6px;font-size:14px;font-weight:550;padding:10px 17px;max-width:90vw;box-shadow:0 6px 20px #0005;z-index:5;text-align:center}
+.frame.missing{background:linear-gradient(115deg,#181b1f,#1f2228)}
+
+.idea{display:block;border-radius:6px;border:1px solid #555b61;background:#101112;color:var(--text);font:16px/1.4 var(--sans);width:100%;padding:10px 12px;margin:0 0 17px}.idea:focus{outline:2px solid var(--hot);outline-offset:2px}.idea::placeholder{color:#abb0b8}
+@media(max-width:390px){header h1{font-size:clamp(16px,4.95vw,19px)}header h1 small{font-size:13px}header h1 svg{width:23px}header .gh{width:22px;height:28px}.count{font-size:12px}}
+.notice:empty,[hidden]{display:none!important}
+@media(max-width:1000px){#wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 17px}header{padding-top:25px}h1{gap:8px}.head{padding:17px}.copy{min-height:38px}.query input{font-size:16px}}
+@media(max-width:660px){header,main,footer{width:92%}header{gap:9px;flex-wrap:wrap;padding-top:21px}.gh{margin-left:auto}.count{padding-top:2px}.query{order:4;flex-basis:100%;padding:7px 11px;margin-top:2px}h1{font-size:22px;gap:7px}nav{margin:7px 0 17px;gap:22px}nav button{font-size:14px;padding:10px 0 12px}#wall{grid-template-columns:1fr;gap:24px}.name{font-size:16px}.copy{min-height:41px;min-width:80px}.by{font-size:13px}dialog{width:97%;max-width:97%;max-height:94dvh}.head{gap:7px;padding:15px 12px 13px 16px}.head h2{font-size:16px}.head .by{font-size:12px}#body{padding:14px 16px 21px}.x{width:28px}.head .copy{min-width:60px;padding:7px 9px}pre{font-size:14px}#sample img{max-height:24dvh}#wall .info{padding-top:9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#lang{flex-shrink:0;display:grid;place-items:center;color:#d2d5d9;border:1px solid var(--edge);min-width:40px;height:36px;padding:5px 7px;font:600 13px var(--sans);border-radius:6px}
+#lang:hover,.share:hover{color:var(--hot);border-color:var(--hot)}
+#tools,.refs,#tail{display:flex;align-items:center;gap:10px}
+#tail{justify-content:center;padding-top:26px;min-height:2px;color:var(--muted);font-size:14px;flex-wrap:wrap}
+#tail:empty{padding-top:0}
+#tail a,.refs a{text-decoration:underline;text-underline-offset:3px}
+.refs{gap:22px;margin-top:25px;color:var(--muted);font-size:13px}
+.again{border-radius:6px;padding:8px 14px;background:#272b2e;color:var(--text);margin:0 8px;font-size:14px}
+.share{display:grid;place-items:center;min-width:34px;height:35px;border-radius:6px;color:#c5c9ca;border:1px solid #41454a}
+#sample{isolation:isolate;height:min(28vh,330px);height:min(28dvh,330px)}
+.frame .poster,.frame .motion,#sample .poster,#sample .motion{display:block;position:absolute;inset:0;object-fit:cover;width:100%;height:100%;pointer-events:none}
+#sample .poster,#sample .motion,.frame .narrow{object-fit:contain;background:#0b0c0d}
+.frame .motion,#sample .motion{opacity:0;transition:opacity .15s ease;background:#0b0c0d}
+.frame .motion.seen,#sample .motion.seen{opacity:1}
+.cover{z-index:-1;background:linear-gradient(142deg,#262b31,#151a21);color:#c9cfd7;font-weight:550;text-align:center}
+article:nth-child(3n+2) .cover{background:linear-gradient(142deg,#272e2d,#151b1d)}
+article:nth-child(3n+3) .cover{background:linear-gradient(142deg,#302b28,#1a191b)}
+.loaded .cover,.showing .cover{visibility:hidden}
+.running,.switch,.playBig{z-index:2;color:white;border-radius:5px;padding:5px 9px;background:#07090cce;position:absolute;font:12px/1.45 var(--sans);border:1px solid #ffffff24}
+.running{display:none;top:10px;left:10px;pointer-events:none}
+.running:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--hot);margin:0 6px 1px 0}
+.showing .running{display:block}
+.switch{right:12px;bottom:10px;min-height:34px}.playBig{min-height:34px;left:12px;bottom:10px}
+dialog .head h2{overflow-wrap:anywhere}
+#body pre{white-space:pre-wrap;word-break:normal}
+html[lang=en] nav{gap:18px}
+@media(min-width:661px) and (max-width:850px){header{gap:9px}.query{width:185px}h1{font-size:19px}h1 small{font-size:13px}.count{font-size:12px}}
+@media(max-width:660px){#lang{margin-left:auto;height:32px;min-width:36px;font-size:12px}header .gh{margin-left:0;padding:5px 0}.query{order:5}header{gap:8px}h1{font-size:clamp(16px,4.65vw,22px);gap:6px}h1 small{font-size:13px}h1 svg{max-width:22px}#sample{height:min(24dvh,52vw)}#tools{gap:6px}.share{min-width:31px;height:36px}.head .copy{min-height:36px}.head{position:relative;padding:15px 14px 11px;gap:10px}.head .label{width:100%}.head h2{font-size:16px;line-height:1.35}.head .by{line-height:1.55}.head #tools .copy svg{display:none}#sample .running{display:none}.switch,.playBig{font-size:12px;padding:6px 8px}.switch{right:8px;bottom:8px}.playBig{left:8px;bottom:8px}}
+@media(max-width:400px){header{gap:6px}h1{font-size:17px;letter-spacing:-.04em}header h1 small{font-size:12px}.gh svg{width:20px;height:20px}.count{font-size:11px}.head{display:grid;grid-template-columns:minmax(0,1fr) auto 24px;grid-template-rows:auto auto;column-gap:8px;row-gap:6px;align-items:center}.head .label{display:contents}.head h2{grid-column:1;grid-row:1}.head .by{grid-column:1/-1;grid-row:2;margin:0;line-height:1.45}#tools{grid-column:2;grid-row:1}.head .x{grid-column:3;grid-row:1;justify-self:end}}
+@media(max-width:359px){h1 small{display:none}.name{font-size:15px}#wall .copy{min-width:68px;padding:5px 8px}}
+@media(prefers-reduced-motion:reduce){article .frame:hover img{transform:none}.frame .motion,#sample .motion{transition:none}}
+
+.frame .play{pointer-events:none}.frame:hover .play{color:var(--hot)}
+.frame.showing .play{display:none}
+@media(max-width:660px){.by{line-height:1.45}.frame .play{font-size:12px}.by a{padding-block:3px}}
+#collections{position:relative;min-width:0;z-index:4}
+#collections summary{cursor:pointer;display:block;list-style:none}
+#collections summary::-webkit-details-marker{display:none}
+#collections .arrow{flex-shrink:0;width:15px;height:15px;color:var(--muted);margin-left:-3px}
+#collections[open] .arrow{transform:rotate(180deg)}
+#collections summary:hover .arrow{color:var(--hot)}
+#menuList{position:absolute;left:0;top:calc(100% + 14px);width:min(290px,89vw);border-radius:9px;padding:6px;border:1px solid #42474b;background:#1a1c1e;box-shadow:0 14px 36px #0006}
+#menuList a,#menuList .here{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 13px;border-radius:5px;font-size:15px;font-weight:550}
+#menuList a:hover,#menuList a:focus-visible{background:#282c30;color:var(--hot)}
+#menuList .here{color:var(--hot);background:#222828}
+#menuList small{color:var(--muted);font:12px var(--mono)}
+#menuList .here small{color:inherit}
+@media(max-width:720px){#collections .arrow{width:13px;margin-left:-2px}}
+@media(min-width:661px) and (max-width:795px){header{gap:8px}.query{width:158px}header h1{font-size:18px}}
+@media(max-width:430px){#collections h1{font-size:17px;gap:5px}#collections h1 small{font-size:12px}}
+@media(max-width:370px){#collections h1 small{display:none}}
+.frame.buffering:after,#sample.buffering:after{content:"";position:absolute;pointer-events:none;z-index:2;top:12px;right:12px;width:15px;height:15px;border:2px solid #fff6;border-top-color:white;border-radius:50%;opacity:0;animation:bufferIn .01s .35s forwards,turn .85s linear infinite;filter:drop-shadow(0 0 2px #0006)}
+@keyframes bufferIn{to{opacity:1}}@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.frame.buffering:after,#sample.buffering:after{opacity:1;animation:none}}
+</style>
+</head>
+<body>
+<header>
+<details id="collections"><summary><h1><svg viewBox="0 0 34 30" fill="currentColor" aria-hidden="true"><path d="M0 5h6v20H0zM11 2l23 13-23 13z"/></svg>Astra × Video <small>视频提示词</small><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></h1></summary><div id="menuList"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/">GPT-6.3 Astra<small>336</small></a><a href="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/">Kling 4.5<small>227</small></a><span class="here" aria-current="page">Astra × Video<small>13</small></span></div></details>
+<span id="count" class="count">13</span>
+<label class="query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input aria-label="搜索画面、作者或提示词" type="search" placeholder="搜画面、作者、原词" autocomplete="off" maxlength="100"></label>
+<button id="lang" type="button" aria-label="Switch to English" translate="no">EN</button>
+<a class="gh" aria-label="GitHub 仓库" href="https://github.com/barryallen903/awesome-astra-video-workflows#readme" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.18c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.19 1.79 1.19 1.03 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.74-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.26.45-2.3 1.19-3.11-.12-.3-.51-1.48.11-3.07 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.22-1.5 3.2-1.19 3.2-1.19.62 1.59.23 2.77.11 3.07.74.81 1.19 1.85 1.19 3.11 0 4.46-2.72 5.44-5.3 5.73.43.37.8 1.07.8 2.16v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg></a>
+</header>
+<main>
+<nav aria-label="分类" id="filters"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">短片</button><button type="button" aria-pressed="false">看视频</button></nav>
+<section aria-label="提示词" id="wall"><article class="boot"><a class="frame" href="https://github.com/barryallen903/awesome-astra-video-workflows/blob/main/prompts.md#p-w-i12"><span class="cover">舞者对上镜中的自己</span></a><div class="info"><div class="label"><b class="name">舞者对上镜中的自己</b><span class="by">@HeyThani</span></div></div></article><article class="boot"><a class="frame" href="https://github.com/barryallen903/awesome-astra-video-workflows/blob/main/prompts.md#p-bian"><span class="cover">汴京春潮</span></a><div class="info"><div class="label"><b class="name">汴京春潮</b><span class="by">@CuiMao</span></div></div></article><article class="boot"><a class="frame" href="https://github.com/barryallen903/awesome-astra-video-workflows/blob/main/prompts.md#p-previs"><span class="cover">给 Seedance 2.5 的动作预演</span></a><div class="info"><div class="label"><b class="name">给 Seedance 2.5 的动作预演</b><span class="by">@bdmarotta</span></div></div></article></section>
+<div id="tail" aria-live="polite"></div>
+<div id="blank" hidden><span>没找到匹配的提示词</span><button id="reset">看全部</button></div>
+<noscript><a href="https://github.com/barryallen903/awesome-astra-video-workflows#readme">在 GitHub 看图和提示词 ↗</a></noscript>
+</main>
+<footer><a id="credits" target="_blank" rel="noopener noreferrer" href="https://github.com/barryallen903/awesome-astra-video-workflows/blob/main/prompts.md">来源与署名 ↗</a><a id="contribute" href="https://github.com/barryallen903/awesome-astra-video-workflows/issues" rel="noopener noreferrer" target="_blank">补充提示词 ↗</a></footer>
+<dialog aria-labelledby="title" id="reader">
+<div class="head"><div class="label"><h2 id="title"></h2><div class="by" id="meta"></div></div><div id="tools"></div><button type="button" class="x" id="close" aria-label="关闭"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+<div id="body"></div>
+</dialog>
+<div role="status" id="toast" aria-live="polite" class="notice"></div>
+<script type="application/json" id="db">{"title":"Astra × Video","repo":"https://github.com/barryallen903/awesome-astra-video-workflows","count":13,"groups":["短片","看视频"],"version":"71","lines":3,"words":"prompts.json?v=71","catalog":"catalog.json?v=71","dict":{"原词":"Original prompt","原片":"Original","原帖":"Original post","初稿":"First draft","模板":"Template","反推词":"Reconstructed","首帧":"First frame","首帧图":"First frame","中文":"Chinese","可灵 4.5 · 插件":"Kling 4.5 · Plugin","作者原词":"Creator prompt","先接好 Higgsfield 插件。":"Connect the Higgsfield plugin first.","短片":"Shorts","作者标注 GPT-6.3，生成中又调整过两次。":"The creator noted GPT-6.3 and made two changes during generation.","3D 预演":"3D previs","原片展示 3D 预演。作者提到可用作 Seedance 2.5 的参考。":"The clip shows a 3D previs. The creator suggests using it as a reference for Seedance 2.5.","反推词 · 朗读录音":"Reconstructed · Voice track","作者反推词":"Creator reconstruction","作者按成片反推。自备朗读音轨，再按录音改词里的署名和时长。":"The author reconstructed the prompt from the film. Supply your own narration and update the credit and duration.","剧本模板":"Script template","编剧模板":"Story template","四幕剧本":"Four-act script","复制剧本":"Copy script","父女合照":"Father and daughter","A · 女儿递出退货小票首帧":"A · The receipt · First frame","A · 女儿递出退货小票":"A · The receipt","B · 女儿举起三根手指首帧":"B · Three fingers · First frame","B · 女儿举起三根手指":"B · Three fingers","C · 自行车少了扶车座的人首帧":"C · Letting go of the bike · First frame","C · 自行车少了扶车座的人":"C · Letting go of the bike","D · 爸爸背着女儿跑首帧":"D · Riding on Dad’s back · First frame","D · 爸爸背着女儿跑":"D · Riding on Dad’s back","作者模板已填入样片剧情。第一段写剧本，下面是角色、首帧和四幕视频词。":"The template includes the sample plot. Copy the script first, followed by the cast, first frames and four acts.","C++ 改镜":"C++ edit","改镜指令":"Shot edit","需打开作者的 C++ 工程。预览是改色前的版本。":"Open the creator’s C++ project. The preview shows the original color.","三杯换位视频":"Cup shuffle clip","自拟练习":"Practice prompt","看视频":"Video analysis","自制图卡碎片":"Paper cutouts","景点视频和三个选项":"Landmark clip + 3 options","遮住笔尖的视频":"Video with a hidden pen tip","本人的无声自拍视频":"Silent selfie video","四页文字和自拍":"Four pages and a selfie","球场侧拍":"Side view of the court","全部":"All","复制":"Copy","已复制":"Copied","关闭":"Close","看原片 ↗":"Watch original ↗","来源与署名 ↗":"Sources \u0026 credits ↗","补充提示词 ↗":"Submit a prompt ↗","复制链接":"Copy link","链接已复制":"Link copied","看全部":"View all","没找到匹配的提示词":"No matching prompts","搜画面、作者、原词":"Title, creator, prompt","视频提示词":"Video prompts","GitHub 仓库":"GitHub repository","提示词":"Prompt","想拍什么":"Your subject","填入你的画面，留空复制原词":"Your scene (optional)","载入原词…":"Loading prompt…","预览":"Preview","重试":"Retry","去 GitHub 看原词 ↗":"Read on GitHub ↗","已选中文字，请点系统菜单里的复制":"Text selected. Use your device’s Copy command.","请稍后重试":"Please try again","搜索画面、作者或提示词":"Search scenes, creators or prompts","未能加载提示词":"Could not load prompt","分类":"Categories","载入更多…":"Loading…","播放预览":"Play preview","暂停预览":"Pause preview","更多提示词":"More prompts","预览出处 ↗":"Preview source ↗","预览未载入":"Preview unavailable","切换画廊":"Switch gallery"},"cards":[{"id":"w-i12","t":"舞者对上镜中的自己","href":"prompts.md#p-w-i12","by":"HeyThani","post":"https://x.com/HeyThani/status/2132462738425213034","group":"短片","kind":"作者原词","source":"https://x.com/HeyThani/status/2132462738425213034","clip":"https://x.com/HeyThani/status/2132462738425213034","time":"原片","need":"可灵 4.5 · 插件","img":"https://camo.githubusercontent.com/e58f87c33e03b1ce31dd4c6893d82f4a8211c1fa20254774f819f1901a1342c7/68747470733a2f2f7062732e7477696d672e636f6d2f616d706c6966795f766964656f5f7468756d622f323133323436323639363837363339323434382f696d672f4f744c6156735f4143655f53576132572e6a7067","alt":"https://pbs.twimg.com/amplify_video_thumb/2132462696876392448/img/OtLaVs_ACe_SWa2W.jpg","note":"先接好 Higgsfield 插件。","m":"https://video.twimg.com/amplify_video/2132462696876392448/vid/avc1/320x338/7bJrFf62EYSnkF0z.mp4?tag=29","remote":true,"en":"A Dancer Battles Her Reflection","inline":["Use Higgsfield plugin to create manga pages about a dancer fighting her own reflection, then animate them with Kling"]},{"id":"bian","t":"汴京春潮","href":"prompts.md#p-bian","by":"CuiMao","post":"https://x.com/CuiMao/status/2131624880613577041","group":"短片","kind":"初稿","source":"https://x.com/CuiMao/status/2131649324849537478","clip":"https://x.com/CuiMao/status/2131624880613577041","time":"2:00","need":"GPT-6.3 · Blender","img":"https://camo.githubusercontent.com/a4af5815f1882dfeebae7afdec6052df0cb649803e3f4a21fc8d22dbf2e8c2ee/68747470733a2f2f7062732e7477696d672e636f6d2f616d706c6966795f766964656f5f7468756d622f323133313632343238373037333431313037322f696d672f6542453873526b4d754a6a704f5275782e6a7067","alt":"https://pbs.twimg.com/amplify_video_thumb/2131624287073411072/img/eBE8sRkMuJjpORux.jpg","note":"作者标注 GPT-6.3，生成中又调整过两次。","badge":"初稿","m":"https://raw.githubusercontent.com/fengyiqicoder/awesome-gpt-6.3-astra/0e2b891698b895c13767415f3656078b88f7fe27/assets/gifs/183.gif","fallback":"https://video.twimg.com/amplify_video/2131624287073411072/vid/avc1/480x270/xq41RX337F_b00j0.mp4?tag=29","credit":"https://github.com/fengyiqicoder/awesome-gpt-6.3-astra/blob/0e2b891698b895c13767415f3656078b88f7fe27/data/works.json#L3882-L3884","en":"Spring Tide in Bianjing","inline":["使用 Blender Cycles 创作一部两分钟的电影级《清明上河图》动画《汴京春潮》，4K分辨率，24FPS，追求极致照片级真实感。参考张艺谋电影的色彩美学、宏大构图与群像调度，以金色晨光、薄雾和逆光展现北宋汴京的繁华盛世。构建规模宏大的古代都城，万千屋宇、商贾云集、驼队穿过“东角子门”，汴河百舸争流，虹桥人潮涌动。以红衣男孩阿满带着伙伴穿街寻父为故事主线，穿插茶坊、酒楼、集市、码头卸货、漕船落桅过桥等经典场面，最终父子通过三声船帮与两声桥栏的敲击相认。采用高空航拍、低机位跟拍、长镜头、远景与多视角交叉剪辑，兼顾城市的宏伟与人物的细腻情感。加入真实自然的宋代人物群像、生活化中文对白、中英双语字幕、市井环境音及Suno生成的史诗国风交响配乐，打造震撼而富有人间烟火气的历史电影。"]},{"id":"2131588184765063368","t":"给 Seedance 2.5 的动作预演","href":"prompts.md#p-previs","by":"bdmarotta","post":"https://x.com/bdmarotta/status/2131588184765063368","group":"短片","kind":"作者原词","clip":"https://motionvideo.xyz/videos/bdmarotta-0bba77","time":"15 秒","need":"3D 预演","img":"https://assets.motionvideo.xyz/motion/bdmarotta-0bba77/poster-34afc5b81c.jpg","alt":"https://camo.githubusercontent.com/4bcf66ef17ce215aaa22ca59358f4cfa1115606a53d851a70d960c5a22de5862/68747470733a2f2f6173736574732e6d6f74696f6e766964656f2e78797a2f6d6f74696f6e2f62646d61726f7474612d3062626137372f706f737465722d333461666335623831632e6a7067","note":"原片展示 3D 预演。作者提到可用作 Seedance 2.5 的参考。","m":"https://assets.motionvideo.xyz/motion/bdmarotta-0bba77/preview-ed7b817bc5.mp4","en":"Action Previs for Seedance 2.5","inline":["show me what you can do with 3D pre-vis reference. make a 3d previs for an action scene - something I could feed into Seedance 2.5 with my character references and make something cool"]},{"id":"peach","t":"桃花源记","href":"prompts.md#p-peach","by":"dotey","post":"https://x.com/dotey/status/2131909617349480880","group":"短片","kind":"作者反推词","source":"https://x.com/dotey/status/2131913414515544465","clip":"https://x.com/dotey/status/2131909617349480880","time":"4:08","need":"反推词 · 朗读录音","img":"https://cdn.jsdelivr.net/gh/JimLiu/taohuayuan@main/film/cover.jpg","alt":"https://raw.githubusercontent.com/JimLiu/taohuayuan/main/film/cover.jpg","note":"作者按成片反推。自备朗读音轨，再按录音改词里的署名和时长。","badge":"反推词","m":"https://raw.githubusercontent.com/fengyiqicoder/awesome-gpt-6.3-astra/0e2b891698b895c13767415f3656078b88f7fe27/assets/gifs/256.gif","fallback":"https://video.twimg.com/amplify_video/2131908161095221248/vid/avc1/480x270/SlZ_TIlHbzkLGlML.mp4?tag=29","credit":"https://github.com/fengyiqicoder/awesome-gpt-6.3-astra/blob/0e2b891698b895c13767415f3656078b88f7fe27/data/works.json#L5428-L5430","en":"Peach Blossom Spring","at":[2,9411]},{"id":"w-e1","t":"我想把爸爸退了","href":"prompts.md#p-w-e1","by":"Flowith","post":"https://github.com/flowith-ai/viral-shorts-kit","group":"短片","kind":"编剧模板","source":"https://github.com/flowith-ai/viral-shorts-kit/blob/6187e888039748cf07ae586b9dc523b6e780a214/skills/fruit-drama/scripts/story.py#L17-L23","clip":"https://github.com/flowith-ai/viral-shorts-kit/releases/download/v0.1.0/fruit-drama-zh.mp4","time":"1:00","need":"剧本模板","img":"https://flowith-ai.github.io/viral-shorts-kit/media/fruit-drama-zh.jpg","alt":"https://camo.githubusercontent.com/08640dabfd8fc54fa63f2ab812611d0c336194699bf6dba1377cc491db111acb/68747470733a2f2f666c6f776974682d61692e6769746875622e696f2f766972616c2d73686f7274732d6b69742f6d656469612f66727569742d6472616d612d7a682e6a7067","note":"作者模板已填入样片剧情。第一段写剧本，下面是角色、首帧和四幕视频词。","license":["CC BY 4.0","https://github.com/flowith-ai/viral-shorts-kit/blob/6187e888039748cf07ae586b9dc523b6e780a214/LICENSE-CONTENT.md"],"first":"四幕剧本","action":"复制剧本","m":"https://flowith-ai.github.io/viral-shorts-kit/media/fruit-drama-zh.mp4","credit":"https://github.com/flowith-ai/viral-shorts-kit/blob/6187e888039748cf07ae586b9dc523b6e780a214/docs/media/fruit-drama-zh.mp4","en":"I Want to Return Dad","parts":["父女合照","A · 女儿递出退货小票首帧","A · 女儿递出退货小票","B · 女儿举起三根手指首帧","B · 女儿举起三根手指","C · 自行车少了扶车座的人首帧","C · 自行车少了扶车座的人","D · 爸爸背着女儿跑首帧","D · 爸爸背着女儿跑"],"at":[9414,22972]},{"id":"twelve-09","t":"把夜市里的红伞换成蓝伞","href":"prompts.md#p-twelve-09","by":"Peter Gostev","post":"https://x.com/petergostev/status/2131526550495588660","group":"短片","kind":"改镜指令","source":"https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/films/twelve-steps-from-the-sea/README.md#give-your-agent-a-first-edit","clip":"https://x.com/petergostev/status/2131526550495588660","time":"2:03","need":"C++ 改镜","img":"https://camo.githubusercontent.com/3f626f446bea046190bbe48fffdea76c76e6f8500adc189963afc7c33f8138eb/68747470733a2f2f7062732e7477696d672e636f6d2f616d706c6966795f766964656f5f7468756d622f323133313532363039353137383531343433322f696d672f356756744935735333464d614131336c2e6a7067","alt":"https://pbs.twimg.com/amplify_video_thumb/2131526095178514432/img/5gVtI5sS3FMaA13l.jpg","note":"需打开作者的 C++ 工程。预览是改色前的版本。","m":"https://raw.githubusercontent.com/fengyiqicoder/awesome-gpt-6.3-astra/0e2b891698b895c13767415f3656078b88f7fe27/assets/gifs/147.gif","fallback":"https://video.twimg.com/amplify_video/2131526095178514432/vid/avc1/540x270/47c7rH9CzwzvdSjl.mp4?tag=29","credit":"https://github.com/fengyiqicoder/awesome-gpt-6.3-astra/blob/0e2b891698b895c13767415f3656078b88f7fe27/data/works.json#L3090-L3092","en":"Turn the Red Umbrella Blue","at":[22975,23313]}],"extra":[{"id":"cups","t":"三只杯子，纸团在哪","href":"vision.md#cups","by":"barryallen903","group":"看视频","kind":"自拟练习","need":"三杯换位视频","en":"Follow the Hidden Paper Ball","inline":["请判断结束时纸团在画面左、中、右哪一杯，或答无法确定。\n给出最后能确认它位置的时间，以及改变你判断的那段画面。分开写亲眼可见和推测。"]},{"id":"paper","t":"把碎纸拼回去","href":"vision.md#paper","by":"barryallen903","group":"看视频","kind":"自拟练习","need":"自制图卡碎片","en":"Reassemble a Shredded Drawing","inline":["视频里是我自绘图卡的碎片，字母只作编号。请给出最有把握的三对相邻碎片。\n每对写清哪两条边能接上、什么线条能接续。发现缺口就标出来，别补画。"]},{"id":"place","t":"从画面认地标","href":"vision.md#place","by":"barryallen903","group":"看视频","kind":"自拟练习","need":"景点视频和三个选项","en":"Recognize a Public Landmark","inline":["仅从我给的三个公共景点名中选一个，也可以答无法确认。不要联网或读文件信息。\n给两个不同的可见线索和秒数，分清招牌文字与建筑特征。只报景点名，不推断个人位置或路线。"]},{"id":"pen","t":"看笔杆猜四个字","href":"vision.md#pen","by":"barryallen903","group":"看视频","kind":"自拟练习","need":"遮住笔尖的视频","en":"Read a Moving Pen","inline":["这是我写四个汉字的无声视频。按顺序给四格答案，认不出的格子填 □。\n每格标出对应秒数和你看见的笔杆动作。不要把答案改成通顺的词。"]},{"id":"lips","t":"无声读唇","href":"vision.md#lips","by":"barryallen903","group":"看视频","kind":"自拟练习","need":"本人的无声自拍视频","en":"Read Lips Without Sound","inline":["这是我本人的无声中文自拍视频。只看画面，不调用专用读唇模型。\n按时间写下能辨认的字，看不准的地方写 □。别替我把奇怪的句子改顺。"]},{"id":"gaze","t":"看视线猜读到哪一页","href":"vision.md#gaze","by":"barryallen903","group":"看视频","kind":"自拟练习","need":"四页文字和自拍","en":"What Page Are They Reading?","inline":["对照我提供的 A、B、C、D 四张排版，判断自拍里我读的是哪一版，或答无法判断。\n指出你能看清的换行或视线移动及对应秒数。不要猜我读到哪个词。"]},{"id":"bounce","t":"网球第一次落地","href":"vision.md#bounce","by":"barryallen903","group":"看视频","kind":"自拟练习","need":"球场侧拍","en":"Find the First Tennis Bounce","inline":["看我这段侧拍，判断球第一次触地的格子和时间，时间从拍手那一刻算起。\n说明用了画面还是声音。看不到落点就列出仍可能的格子，不必画出完整轨迹。"]}]}</script>
+<script>
+
+'use strict';
+const $=s=>document.querySelector(s);
+const payload=$('#db'), data=JSON.parse(payload.textContent);
+payload.remove();
+const wall=$('#wall'), nav=$('#filters'), dlg=$('#reader'), search=$('.query input'), main=$('#body'), blank=$('#blank'), tail=$('#tail');
+const draw=(tag,cls='',text='')=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
+const glyphs={copy:'M8 9h11v12H8zM5 16H3V3h11v3',done:'m4 12 5 5L20 6',play:'M6 3l14 9-14 9z',share:'M10.5 13.5a4.6 4.6 0 0 0 6.5 0l3-3a4.6 4.6 0 0 0-6.5-6.5l-1.7 1.7M13.5 10.5a4.6 4.6 0 0 0-6.5 0l-3 3A4.6 4.6 0 0 0 10.5 20l1.7-1.7'};
+function icon(k){
+ const ns='http://www.w3.org/2000/svg',v=document.createElementNS(ns,'svg'),p=document.createElementNS(ns,'path');
+ v.setAttribute('aria-hidden','true');v.setAttribute('viewBox','0 0 24 24');v.setAttribute('fill',k==='play'?'currentColor':'none');
+ v.setAttribute('stroke','currentColor');v.setAttribute('stroke-width','1.9');v.setAttribute('stroke-linejoin','round');v.setAttribute('stroke-linecap','round');
+ p.setAttribute('d',glyphs[k]);v.append(p);return v;
+}
+function link(text,href,cls=''){const a=draw('a',cls,text);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
+const url=new URL(location.href);
+let en=url.searchParams.get('lang')==='en';
+function tr(s){if(!s)return '';if(!en)return s;return data.dict[s]||s.replace(/(\d+) 秒/g,'$1s').replace(/、/g,', ')}
+const title=c=>en?c.en:c.t;
+const norm=s=>String(s).normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
+const specs=new Map(),wordRows=new Map(),pending=new Map(),allCards=data.cards,filters=new Map();
+let trimTextTimer,category='',opened=null,trigger=null,toastUntil,previousY=0,ready=false,catalogTask,allTextTask,loadedAll=false,epoch=0,results=[],built=0,entryEpoch=0;
+const seedCount=allCards.length,recents=new Set();
+if(data.extra){allCards.push(...data.extra);delete data.extra;ready=true}
+const picker=$('#collections');
+function connectGalleries(){
+ picker.querySelector('summary').title=tr('切换画廊');
+ for(const a of picker.querySelectorAll('a')){
+  const h=new URL(a.href);if(en)h.searchParams.set('lang','en');else h.searchParams.delete('lang');a.href=h.href
+ }
+}
+document.addEventListener('click',e=>{if(picker.open&&!picker.contains(e.target))picker.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&picker.open){picker.open=false;picker.querySelector('summary').focus({preventScroll:true})}});
+picker.addEventListener('focusout',e=>{if(e.relatedTarget&&!picker.contains(e.relatedTarget))picker.open=false});
+function setLanguage(){
+ connectGalleries();
+ document.documentElement.lang=en?'en':'zh-CN';
+ document.title=data.title+' · '+tr('视频提示词');
+ $('h1 small').textContent=tr('视频提示词');
+ $('#lang').textContent=en?'中文':'EN';$('#lang').setAttribute('aria-label',en?'切换到中文':'Switch to English');
+ search.placeholder=tr('搜画面、作者、原词');search.setAttribute('aria-label',tr('搜索画面、作者或提示词'));
+ $('#close').setAttribute('aria-label',tr('关闭'));$('.gh').setAttribute('aria-label',tr('GitHub 仓库'));
+ $('#blank span').textContent=tr('没找到匹配的提示词');$('#reset').textContent=tr('看全部');
+ $('#credits').textContent=tr('来源与署名 ↗');$('#contribute').textContent=tr('补充提示词 ↗');
+ nav.setAttribute('aria-label',tr('分类'));wall.setAttribute('aria-label',tr('提示词'));
+ for(const [k,b]of filters)b.textContent=tr(k||'全部');
+}
+function notice(str){
+ const el=$('#toast');(dlg.open?dlg:document.body).append(el);el.textContent=str;clearTimeout(toastUntil);
+ toastUntil=setTimeout(()=>{el.textContent=''},1650);
+}
+function indexCards(list){
+ for(const c of list){
+  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),...(c.parts||[])].join(' '));
+  if(c.inline){wordRows.set(c.id,c.inline);delete c.inline}
+ }
+}
+function trEn(s){return data.dict[s]||s||''}
+function timed(path,opts={},timeout=16000){
+ const control=new AbortController(),clock=setTimeout(()=>control.abort(),timeout);
+ return fetch(path,{...opts,credentials:'omit',signal:control.signal}).then(async r=>{
+  if(!r.ok||r.status!==200&&r.status!==206)throw Error('load');
+  const value=await r.json();return [r.status,value]
+ }).finally(()=>clearTimeout(clock));
+}
+function rowOk(c,v){return Array.isArray(v)&&v.length===1+(c.parts?.length||0)&&v.every(s=>typeof s==='string'&&s.length>0)}
+function remember(c,parts){
+ if(!rowOk(c,parts))throw Error('row');
+ wordRows.set(c.id,parts);
+ if(!loadedAll&&c.at){recents.delete(c.id);recents.add(c.id);if(recents.size>12){const old=recents.values().next().value;recents.delete(old);wordRows.delete(old)}}
+ return parts
+}
+function loadCatalog(){
+ if(ready)return Promise.resolve(true);
+ if(!catalogTask)catalogTask=timed(data.catalog,{},24000).then(([,doc])=>{
+  if(doc.version!==data.version||!Array.isArray(doc.cards)||doc.cards.length+seedCount!==data.count)throw Error('catalog');
+  indexCards(doc.cards);allCards.push(...doc.cards);ready=true;return true
+ }).catch(()=>{catalogTask=null;return false});
+ return catalogTask
+}
+function discardIndex(){
+ clearTimeout(trimTextTimer);
+ if(!loadedAll)return;
+ for(const c of allCards){
+  if(c.at&&!recents.has(c.id)&&!pending.has(c.id)&&c!==opened)wordRows.delete(c.id)
+ }
+ loadedAll=false;allTextTask=null
+}
+function maybeDiscard(){
+ clearTimeout(trimTextTimer);
+ if(!search.value.trim()&&loadedAll)trimTextTimer=setTimeout(discardIndex,10000)
+}
+function adoptLibrary(list){
+ if(!Array.isArray(list)||list.length!==data.lines||list.some(row=>!Array.isArray(row)||typeof row[0]!=='string'||typeof row[1]!=='string'))throw Error('library');
+ for(const [id,...parts]of list)wordRows.set(id,parts);
+ loadedAll=true;maybeDiscard()
+}
+async function allWords(){
+ if(loadedAll)return;
+ if(!allTextTask)allTextTask=timed(data.words,{},34000).then(([,doc])=>adoptLibrary(doc)).catch(e=>{allTextTask=null;throw e});
+ return allTextTask
+}
+async function fetchRow(c,partial){
+ const [a,b]=c.at,controller=new AbortController(),timer=setTimeout(()=>controller.abort(),partial?12000:28000);
+ try{
+  const r=await fetch(data.words,{credentials:'omit',signal:controller.signal,headers:partial?{Range:'bytes='+a+'-'+b}:{}});
+  if(!r.ok)throw Error('unavailable');
+  let row;
+  if(r.status===206){
+   if(r.headers.get('Content-Encoding')&&r.headers.get('Content-Encoding')!=='identity'){
+    r.body?.cancel().catch(()=>{});throw Error('compressed range')
+   }
+   row=await r.json()
+  }else if(r.status===200&&r.body?.getReader&&window.TextDecoder){
+   const reader=r.body.getReader(),part=new Uint8Array(b-a+1);let end=0;
+   try{
+    while(end<=b){
+     const packet=await reader.read();if(packet.done)throw Error('short');
+     const begin=end;end+=packet.value.length;
+     if(end>a)part.set(packet.value.subarray(Math.max(0,a-begin),Math.min(packet.value.length,b+1-begin)),Math.max(0,begin-a))
+    }
+    row=JSON.parse(new TextDecoder().decode(part))
+   }finally{reader.cancel().catch(()=>{})}
+  }else if(r.status===200)row=(await r.json()).find(x=>x[0]===c.id);
+  if(!Array.isArray(row)||row[0]!==c.id)throw Error('entry');
+  return remember(c,row.slice(1))
+ }finally{clearTimeout(timer)}
+}
+function words(c){
+ if(wordRows.has(c.id))return Promise.resolve(wordRows.get(c.id));
+ if(pending.has(c.id))return pending.get(c.id);
+ const promise=(async()=>{
+  if(allTextTask)try{await allTextTask}catch{}
+  if(wordRows.has(c.id))return wordRows.get(c.id);
+  try{return await fetchRow(c,true)}catch{return fetchRow(c,false)}
+ })().finally(()=>pending.delete(c.id));
+ pending.set(c.id,promise);
+ return promise
+}
+function fallback(text){
+ const pos=window.scrollY, ae=document.activeElement,tmp=draw('textarea');tmp.setAttribute('readonly','');tmp.style.cssText='position:fixed;top:0;left:0;opacity:0;pointer-events:none';tmp.value=text;
+ (dlg.open?dlg:document.body).append(tmp);tmp.focus({preventScroll:true});tmp.select();tmp.setSelectionRange(0,text.length);
+ let ok=false;
+ try{ok=document.execCommand('copy')}catch{}
+ finally{tmp.remove();if(ae)ae.focus({preventScroll:true});if(pos!==window.scrollY)window.scrollTo(0,pos)}
+ return ok;
+}
+async function put(value){
+ if(typeof value==='string'){if(!value)return false;try{await navigator.clipboard.writeText(value);return true}catch{return fallback(value)}}
+ if(window.ClipboardItem&&navigator.clipboard?.write){
+  try{
+   const blob=value.then(txt=>new Blob([txt],{type:'text/plain'}));
+   blob.catch(()=>{});await navigator.clipboard.write([new ClipboardItem({'text/plain':blob})]);return true
+  }catch{}
+ }
+ return put(await value)
+}
+function copyBtn(c,which=0,custom=null){
+ const b=draw('button','copy');b.type='button';
+ const lbl=c.parts?.length?(which?c.parts[which-1]:c.first):'';
+ const caption=tr(which===0&&c.action?c.action:'复制');let timer,busy=false;
+ function status(g,s){b.replaceChildren(icon(g),document.createTextNode(s))}
+ status('copy',caption);
+ b.setAttribute('aria-label',en?'Copy '+title(c)+(lbl?' · '+tr(lbl):'')+' prompt':'复制'+c.t+(lbl?' · '+lbl:'')+'的提示词');
+ b.addEventListener('click',async()=>{
+  if(busy)return;
+  busy=true;b.setAttribute('aria-busy','true');clearTimeout(timer);
+  try{
+   const txt=custom?custom():wordRows.get(c.id)?.[which]||words(c).then(row=>row[which]);
+   if(typeof txt!=='string')b.textContent='…';
+   if(await put(txt)){
+    b.classList.add('done');status('done',tr('已复制'));
+    if(lbl)notice(tr('已复制')+' · '+tr(lbl));
+    timer=setTimeout(()=>{status('copy',caption);b.classList.remove('done')},1800);
+   }else{
+    if(!dlg.open)await detail(c,b);
+    const p=main.querySelectorAll('pre')[which];
+    if(p){const r=document.createRange();r.selectNodeContents(p);const s=window.getSelection();s.removeAllRanges();s.addRange(r);p.scrollIntoView({block:'nearest'});notice(tr('已选中文字，请点系统菜单里的复制'))}
+    status('copy',caption)
+   }
+  }catch{
+   status('copy',caption);
+   if(!dlg.open)detail(c,b);else notice(tr('请稍后重试'))
+  }finally{busy=false;b.removeAttribute('aria-busy')}
+ });
+ return b;
+}
+function shareBtn(){
+ const b=draw('button','share');b.type='button';b.append(icon('share'));b.title=tr('复制链接');b.setAttribute('aria-label',b.title);
+ b.onclick=async()=>{if(await put(location.href)){notice(tr('链接已复制'));b.replaceChildren(icon('done'));setTimeout(()=>b.replaceChildren(icon('share')),1450)}else notice(tr('请稍后重试'))};
+ return b
+}
+
+
+// Only near-screen posters are mounted. All cards share one active motion preview.
+const touch=()=>matchMedia('(hover:none),(pointer:coarse)').matches;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const light=()=>reduced.matches||navigator.connection?.saveData||/^(slow-)?2g$/.test(navigator.connection?.effectiveType||'');
+const nearby=new Set();
+let playing=null,waiting=null,previewJob=0,scrollJob=0;
+function dispose(node){
+ if(!node)return;
+ if(node.tagName==='VIDEO'){node.pause();node.removeAttribute('src');node.load()}
+ else if(node.tagName==='CANVAS'){node.width=1;node.height=1}
+ else if(node.tagName==='IMG')node.removeAttribute('src');
+ node.remove()
+}
+function stopPreview(){
+ clearTimeout(previewJob);const prev=waiting;waiting=null;prev?.update?.();
+ const current=playing;playing=null;
+ if(!current)return;
+ clearTimeout(current.cut);clearTimeout(current.expire);
+ current.wrap.classList.remove('showing','buffering');current.wrap.update?.();
+ if(current.el){current.el.onerror=current.el.onplaying=current.el.onloadeddata=current.el.onload=current.el.onended=null;dispose(current.el)}
+}
+function preview(wrap,force=false){
+ if(!wrap||!wrap.isConnected||document.hidden||(!force&&light())||dlg.open&&wrap.id!=='sample'||playing?.wrap===wrap)return;
+ const c=wrap.record;if(!c?.m||c.off)return;
+ const rect=wrap.getBoundingClientRect();
+ if(rect.bottom<=12||rect.top>=innerHeight-12)return;
+ stopPreview();
+ wrap.classList.add('buffering');
+ const run=playing={wrap},movies=[c.m,c.fallback].filter(Boolean);
+ if(wrap.id==='sample'&&movies.length>1&&movies[1].startsWith('https://video.twimg.com/')&&!/\.mp4(?:[?#]|$)/i.test(movies[0]))movies.reverse();
+ wrap.update?.();
+ function play(i){
+  if(playing!==run)return;
+  if(i>=movies.length){stopPreview();if(wrap.id==='sample'){notice(tr('预览未载入'));wrap.update?.()}else c.off=true;return}
+  const u=movies[i],isFilm=/\.mp4(?:\?|#|$)/i.test(u),full=isFilm&&(c.remote||u.startsWith('https://video.twimg.com/'));
+  if(full&&touch()&&!force&&wrap.id!=='sample'){stopPreview();return}
+  const v=draw(isFilm?'video':'img','motion');run.el=v;
+  v.setAttribute('aria-hidden','true');v.setAttribute('tabindex','-1');
+  const active=()=>playing===run&&run.el===v;
+  const fail=()=>{
+   if(!active())return;
+   clearTimeout(run.expire);run.el=null;v.onerror=null;dispose(v);play(i+1)
+  };
+  const show=()=>{
+   if(!active())return;
+   clearTimeout(run.expire);
+   const ratio=isFilm?v.videoWidth/v.videoHeight:v.naturalWidth/v.naturalHeight;
+   v.classList.toggle('narrow',ratio<1.35);
+   v.classList.add('seen');wrap.classList.remove('buffering');wrap.classList.add('showing');
+   run.cut=setTimeout(()=>{if(active())stopPreview()},full?5300:12000)
+  };
+  v.onerror=fail;run.expire=setTimeout(fail,i===0&&movies.length>1?3600:10000);
+  if(isFilm){
+   v.preload='none';v.muted=true;v.defaultMuted=true;v.playsInline=true;v.disablePictureInPicture=true;
+   v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('disableremoteplayback','');
+   v.onplaying=()=>{if(active()&&!wrap.classList.contains('showing'))show()};
+   v.onended=()=>{if(active())stopPreview()};v.loop=!full;
+   wrap.append(v);
+   v.src=u+(full?'#t=0,5':'');
+   v.play().catch(e=>{if(!active())return;if(e.name==='NotAllowedError')stopPreview();else fail()})
+  }else{
+   v.alt='';v.decoding='async';v.referrerPolicy='no-referrer';v.onload=show;
+   wrap.append(v);v.src=u
+  }
+ }
+ play(0)
+}
+function schedule(wrap,ms){
+ if(!wrap||!wrap.record?.m||wrap.record.off||waiting===wrap||playing?.wrap===wrap||light())return;
+ stopPreview();waiting=wrap;
+ previewJob=setTimeout(()=>{waiting=null;preview(wrap);wrap.update?.()},ms)
+}
+function stopFor(wrap){if(playing?.wrap===wrap||waiting===wrap)stopPreview()}
+function mountPoster(wrap){
+ if(wrap.cleanup)return;
+ const c=wrap.record;let done=false,removed=false,backupStarted=false,backupFailed=false,firstFailed=false,backupTimer;
+ const ids=[];
+ function lost(){
+  if(removed||done||!firstFailed||!backupFailed)return;
+  wrap.classList.add('missing');
+  const tag=wrap.querySelector('.cover');
+  if(tag)tag.textContent=title(c);
+ }
+ function get(src,alt){
+  if(removed||done)return;
+  const im=new Image();ids.push(im);im.alt=title(c);im.decoding='async';im.referrerPolicy='no-referrer';im.className='poster';
+  if(wrap.quick)im.fetchPriority='high';
+  im.onerror=()=>{if(removed||done)return;if(alt)backupFailed=true;else{firstFailed=true;backup()}lost()};
+  im.onload=()=>{
+   if(removed||done||!im.naturalWidth)return;
+   done=true;clearTimeout(backupTimer);
+   for(const other of ids)if(other!==im){other.onerror=other.onload=null;other.removeAttribute('src')}
+   const ratio=im.naturalWidth/im.naturalHeight;
+   let p=im;
+   if(c.freeze&&(!c.still||alt)){
+    try{
+     p=draw('canvas','poster');p.width=Math.min(im.naturalWidth,Math.round(500*Math.min(1,ratio)));p.height=Math.round(p.width/ratio);
+     p.setAttribute('role','img');p.setAttribute('aria-label',title(c));
+     p.getContext('2d').drawImage(im,0,0,p.width,p.height);
+     im.onerror=im.onload=null;im.removeAttribute('src')
+    }catch{p=im}
+   }
+   p.classList.toggle('narrow',ratio<1.35);
+   wrap.prepend(p);wrap.classList.add('loaded');wrap.classList.remove('missing');ids.length=0
+  };
+  im.src=src
+ }
+ function backup(){if(removed||done||backupStarted)return;backupStarted=true;if(c.alt&&c.alt!==c.img)get(c.alt,true);else{backupFailed=true;lost()}}
+ wrap.cleanup=()=>{
+  removed=true;clearTimeout(backupTimer);for(const im of ids){im.onload=im.onerror=null;im.removeAttribute('src')}
+  ids.length=0;dispose(wrap.querySelector('.poster'));wrap.classList.remove('loaded');wrap.cleanup=null
+ };
+ get(c.img,false);backupTimer=setTimeout(backup,wrap.quick?1150:2900)
+}
+function leave(wrap){
+ stopFor(wrap);nearby.delete(wrap);
+ wrap.cleanup?.()
+}
+function chooseTouch(){
+ if(!touch()||document.hidden||dlg.open||light())return;
+ let best=null,score=Infinity;
+ for(const wrap of nearby){
+  const c=wrap.record;if(!c.m||c.off||!wrap.isConnected||c.remote)continue;
+  const b=wrap.getBoundingClientRect(),height=Math.max(0,Math.min(b.bottom,innerHeight)-Math.max(0,b.top)),distance=Math.abs((b.top+b.bottom-innerHeight)/2);
+  if(height>.7*b.height&&distance<score){score=distance;best=wrap}
+ }
+ if(best)schedule(best,220);else stopPreview()
+}
+function onMove(){
+ if(playing&&!dlg.open){const b=playing.wrap.getBoundingClientRect();if(b.top>innerHeight-16||b.bottom<16)stopPreview()}
+ if(touch()){clearTimeout(scrollJob);scrollJob=setTimeout(chooseTouch,130)}
+}
+const watch='IntersectionObserver'in window?new IntersectionObserver(entries=>{
+ for(const e of entries){
+  if(e.isIntersecting&&e.target.isConnected){
+   nearby.add(e.target);mountPoster(e.target)
+  }else leave(e.target)
+ }
+ onMove()
+},{rootMargin:'250px 0px'}):null;
+function attach(wrap,c,quick=false){
+ wrap.record=c;wrap.quick=quick;
+ if(wrap.id==='sample'||!watch)mountPoster(wrap);else watch.observe(wrap);
+ if(!c.m)return;
+ const badge=draw('span','running',tr('预览'));badge.setAttribute('aria-hidden','true');wrap.append(badge);
+ if(wrap.id!=='sample'){
+  wrap.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'||e.pointerType==='pen')schedule(wrap,230)});
+  wrap.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')stopFor(wrap)});
+  wrap.addEventListener('focus',()=>{if(wrap.matches(':focus-visible'))schedule(wrap,380)});
+  wrap.addEventListener('blur',()=>stopFor(wrap))
+ }
+}
+window.addEventListener('scroll',onMove,{passive:true});
+window.addEventListener('pagehide',stopPreview);
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stopPreview();if(!search.value.trim())discardIndex()}else onMove()});
+reduced.addEventListener?.('change',()=>{if(reduced.matches)stopPreview()});
+function buttonFor(c,cls,text=''){
+ const b=draw('button',cls,text);b.type='button';b.title=title(c);
+ b.setAttribute('aria-label',en?'View '+title(c)+' prompt':'查看'+c.t+'的提示词');
+ b.addEventListener('click',()=>detail(c,b));return b
+}
+function card(c,i){
+ const article=draw('article',c.img?'':'words');article.dataset.key=c.id;
+ if(c.img){
+  const media=draw('div','media'),thumb=buttonFor(c,'frame');
+  thumb.append(draw('span','cover',title(c)));media.append(thumb);attach(thumb,c,i<4);
+  if(c.m){
+   const play=draw('span','play');play.setAttribute('aria-hidden','true');
+   play.append(icon('play'),document.createTextNode(tr(!c.time||c.time==='原片'||c.time==='模板'?'预览':c.time)));
+   thumb.append(play)
+  }
+  article.append(media)
+ }
+ const info=draw('div','info'),label=draw('div','label'),by=draw('div','by');
+ if(c.post)by.append(link('@'+c.by,c.post));else by.append(document.createTextNode(tr(c.kind)));
+ if(c.need)by.append(draw('span','',tr(c.need)));else if(c.badge)by.append(draw('span','',tr(c.badge)));
+ label.append(buttonFor(c,'name',title(c)),by);info.append(label,copyBtn(c));article.append(info);
+ if(!c.img)article.append(draw('p','',wordRows.get(c.id)?.[0]||''));
+ return article
+}
+
+
+function releaseSample(){
+ const old=main.querySelector('#sample');
+ if(old)leave(old);
+}
+function makeSample(c){
+ const frame=draw('div','');frame.id='sample';
+ frame.append(draw('span','cover',title(c)));
+ if(c.m){
+  const b=draw('button','switch');b.type='button';
+  const update=()=>{
+   const go=playing?.wrap!==frame&&waiting!==frame;
+   b.textContent=tr(go?'播放预览':'暂停预览');
+   b.setAttribute('aria-pressed',String(!go))
+  };
+  frame.update=update;
+  b.onclick=()=>{if(playing?.wrap===frame||waiting===frame)stopPreview();else{c.off=false;preview(frame,true)}update()};
+  update();frame.append(b);
+ }
+ if(c.clip){const more=link('',c.clip,'playBig');more.append(icon('play'),document.createTextNode(tr('看原片 ↗')));frame.append(more)}
+ main.append(frame);attach(frame,c,true);
+ return frame
+}
+async function detail(c,from){
+ const current=++entryEpoch;stopPreview();releaseSample();
+ if(!dlg.open){previousY=window.scrollY;trigger=from||null}
+ opened=c;
+ const anchor='#'+encodeURIComponent(c.id);
+ if(location.hash!==anchor){if(from&&!location.hash)history.pushState({gallery:c.id},'',anchor);else history.replaceState(null,'',anchor)}
+ $('#title').textContent=title(c);
+ const meta=$('#meta'),add=(node)=>{if(meta.childNodes.length)meta.append(' · ');meta.append(node)};
+ meta.replaceChildren();
+ if(c.post)add(link('@'+c.by,c.post));
+ if(c.source&&c.source!==c.post)add(link(tr(c.kind||'原帖'),c.source));else if(c.kind)add(tr(c.kind));
+ if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need)add(tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
+ const first=draw('pre'),custom=c.slot?()=>first.textContent||wordRows.get(c.id)?.[0]||words(c).then(v=>v[0]):null;
+ $('#tools').replaceChildren(shareBtn(),copyBtn(c,0,custom));main.replaceChildren();
+ const sample=c.img?makeSample(c):null;
+ if(c.note)main.append(draw('p','input-note',tr(c.note)));
+ if(c.parts?.length&&c.first)main.append(draw('p','input-note',tr(c.first)));
+ const busy=draw('p','input-note',tr('载入原词…'));busy.setAttribute('role','status');main.append(busy);
+ if(!dlg.open){dlg.showModal();$('#close').focus({preventScroll:true})}
+ main.scrollTop=0;
+ if(sample&&c.m&&!c.off){schedule(sample,240);sample.update?.()}
+ const book=data.repo+'/blob/main/'+c.href;
+ try{
+  const list=await words(c);
+  if(current!==entryEpoch||!dlg.open)return;
+  if(!rowOk(c,list))throw Error('content');
+  busy.remove();first.textContent=list[0];
+  if(c.slot){
+   const field=draw('input','idea');field.type='text';field.placeholder=tr('填入你的画面，留空复制原词');field.setAttribute('aria-label',tr('想拍什么'));field.autocomplete='off';
+   field.addEventListener('input',()=>{const idea=field.value.trim();first.textContent=idea?list[0].replace(c.slot,()=>idea):list[0]});
+   main.append(field)
+  }
+  main.append(first);
+  (c.parts||[]).forEach((label,i)=>{const row=draw('div','part');row.append(draw('strong','',tr(label)),copyBtn(c,i+1));main.append(row,draw('pre','',list[i+1]))});
+  const refs=draw('div','refs');refs.append(link('GitHub ↗',book));
+  if(c.credit&&![c.source,c.clip,c.post].includes(c.credit))refs.append(link(tr('预览出处 ↗'),c.credit));
+  main.append(refs)
+ }catch{
+  if(current!==entryEpoch||!dlg.open)return;
+  busy.textContent=tr('未能加载提示词');
+  const retry=draw('button','again',tr('重试'));retry.onclick=()=>detail(c,from);
+  main.append(retry,link(tr('去 GitHub 看原词 ↗'),book))
+ }
+}
+main.addEventListener('scroll',()=>{const f=main.querySelector('#sample');if(f&&f.getBoundingClientRect().bottom<=main.getBoundingClientRect().top+12)stopFor(f)},{passive:true});
+function closeReader(fromRoute){
+ if(!dlg.open)return;
+ dlg.close();clearReader(fromRoute===true)
+}
+function clearReader(fromRoute){
+ if(!opened||dlg.open)return;
+ const activeId=opened?.id;
+ ++entryEpoch;opened=null;stopPreview();releaseSample();main.replaceChildren();$('#tools').replaceChildren();
+ const toast=$('#toast');toast.textContent='';document.body.append(toast);
+ if(!fromRoute&&location.hash==='#'+encodeURIComponent(activeId)){
+  if(history.state?.gallery===activeId)history.back();
+  else history.replaceState(null,'',location.pathname+location.search)
+ }
+ if(trigger?.isConnected)trigger.focus({preventScroll:true});
+ else if(trigger)search.focus({preventScroll:true});
+ if(window.scrollY!==previousY)window.scrollTo(0,previousY);
+ onMove()
+}
+dlg.addEventListener('close',()=>clearReader(false));
+dlg.addEventListener('cancel',e=>{e.preventDefault();closeReader()});
+$('#close').addEventListener('click',closeReader);
+dlg.addEventListener('click',e=>{if(e.target!==dlg)return;const b=dlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)closeReader()});
+function select(key){
+ category=key;search.value='';render();
+ const b=filters.get(key);if(b){const x=b.offsetLeft-nav.offsetLeft;nav.scrollLeft=Math.max(0,x-(nav.offsetWidth-b.offsetWidth)/2)}
+}
+nav.replaceChildren();for(const n of ['',...data.groups]){
+ const b=draw('button');b.type='button';b.addEventListener('click',()=>select(n));nav.append(b);filters.set(n,b)
+}
+function releaseWall(){
+ for(const f of wall.querySelectorAll('.frame')){watch?.unobserve(f);leave(f)}
+ wall.replaceChildren();built=0
+}
+function appendBatch(n=18){
+ const out=document.createDocumentFragment(),until=Math.min(results.length,built+n);
+ for(;built<until;built++)out.append(card(results[built],built));
+ wall.append(out);
+ setTail()
+}
+const endWatch='IntersectionObserver'in window?new IntersectionObserver(entries=>{
+ if(entries.some(e=>e.isIntersecting)&&built<results.length)appendBatch()
+},{rootMargin:'480px 0px'}):null;
+let catalogError=false,searchError=false,busySearch=false,queryJob;
+function setTail(){
+ endWatch?.unobserve(tail);tail.replaceChildren();
+ if(built<results.length){
+  const b=draw('button','again',tr('更多提示词'));b.onclick=()=>appendBatch();tail.append(b);endWatch?.observe(tail)
+ }else if(catalogError||searchError){
+  const b=draw('button','again',tr('重试'));b.onclick=()=>{if(catalogError)startCatalog();else render()};
+  tail.append(draw('span','',tr('未能加载提示词')),b,link(tr('去 GitHub 看原词 ↗'),data.repo+'#readme'))
+ }else if(!ready||busySearch)tail.textContent=tr('载入更多…');
+ blank.hidden=!!results.length||!ready||busySearch||searchError
+}
+function listHits(terms){
+ if(!terms.length)return category?allCards.filter(c=>c.group===category):allCards.slice();
+ return allCards.filter(c=>{
+  if(category&&c.group!==category)return false;
+  const missing=terms.filter(t=>!c.search.includes(t));if(!missing.length)return true;
+  const row=wordRows.get(c.id);if(!row)return false;
+  const inside=norm(row.join(' '));return missing.every(t=>inside.includes(t))
+ })
+}
+function updateGrid(terms,reset){
+ const next=listHits(terms);
+ const extending=!reset&&next.length>=built&&results.slice(0,built).every((c,i)=>c===next[i]);
+ if(!extending)releaseWall();
+ results=next;
+ $('#count').textContent=!category&&!terms.length?data.count:results.length;
+ for(const [k,b] of filters)b.setAttribute('aria-pressed',String(k===category));
+ if(built<Math.min(results.length,12))appendBatch(12-built);else setTail()
+}
+function render(reset=true){
+ const current=++epoch,terms=norm(search.value).split(' ').map(x=>x.replace(/^@/,'')).filter(Boolean);
+ clearTimeout(queryJob);maybeDiscard();searchError=false;
+ busySearch=!!terms.length&&!loadedAll;
+ updateGrid(terms,reset);
+ if(!busySearch)return;
+ queryJob=setTimeout(async()=>{
+  try{await allWords()}catch{if(epoch===current)searchError=true}
+  if(epoch===current){busySearch=false;updateGrid(terms,false)}
+ },330)
+}
+function fromHash(){
+ let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
+ const c=specs.get(id);
+ if(c){if(opened!==c||!dlg.open)detail(c,null)}
+ else if(dlg.open)closeReader(true)
+}
+async function startCatalog(){
+ catalogError=false;setTail();
+ const ok=await loadCatalog();catalogError=!ok;
+ if(ok){render(false);fromHash()}else setTail()
+}
+search.addEventListener('input',()=>{category='';nav.scrollLeft=0;render()});
+$('#reset').addEventListener('click',()=>{select('');search.focus()});
+$('#lang').addEventListener('click',()=>{
+ en=!en;const next=new URL(location.href);next.searchParams.set('lang',en?'en':'zh');history.replaceState(null,'',next.href);
+ setLanguage();render()
+});
+indexCards(allCards);setLanguage();render();fromHash();window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',fromHash);
+if(!ready)startCatalog();
+
+</script>
+</body>
+</html>

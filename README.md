@@ -1,6 +1,6 @@
-# Astra × Video Prompts
+<a href="https://barryallen903.github.io/awesome-astra-video-workflows/"><img src="./cover.svg" width="100%" alt="Astra × Video · 视频提示词 · 点击进入画廊，预览并复制 · Open gallery"></a>
 
-点封面看提示词，点 ▶ 看原片。
+6 组短片提示词 · [7 个看视频的玩法](#vision)　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-astra-video-workflows/)　·　[English ↗](https://barryallen903.github.io/awesome-astra-video-workflows/?lang=en)
 
 <a id="make"></a>
 
@@ -16,6 +16,8 @@
 <td width="33%" valign="top"><a href="prompts.md#p-twelve-09"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526095178514432/img/5gVtI5sS3FMaA13l.jpg" alt="把夜市里的红伞换成蓝伞" width="100%"></a><br><a href="prompts.md#p-twelve-09"><b>把夜市里的红伞换成蓝伞</b></a><br><sub><a href="https://github.com/petergpt/cpp-3d-styles/blob/21d98c164488e72c8a36d21b4824247d39ea9118/films/twelve-steps-from-the-sea/README.md#give-your-agent-a-first-edit">@Peter Gostev</a> · <a href="https://x.com/petergostev/status/2131526550495588660">▶ 2:03</a></sub></td>
 </tr>
 </table>
+
+<a id="vision"></a>
 
 ## 看视频猜答案
 
