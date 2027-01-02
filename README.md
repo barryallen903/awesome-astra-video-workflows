@@ -1,6 +1,8 @@
 <a href="https://barryallen903.github.io/awesome-astra-video-workflows/"><img src="./cover.svg" width="100%" alt="Astra × Video · 视频提示词 · 点击进入画廊，预览并复制 · Open gallery"></a>
 
-6 组短片提示词 · [7 个看视频的玩法](#vision)　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-astra-video-workflows/)　·　[English ↗](https://barryallen903.github.io/awesome-astra-video-workflows/?lang=en)
+6 组短片提示词 · [7 个看视频的玩法](#vision)　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-astra-video-workflows/)　·　[English gallery ↗](https://barryallen903.github.io/awesome-astra-video-workflows/?lang=en)　·　[English shot guide](p/README.md)
+
+[动作预演](https://barryallen903.github.io/awesome-astra-video-workflows/p/previs.html)　·　[只换雨伞颜色](https://barryallen903.github.io/awesome-astra-video-workflows/p/umbrella.html)　·　[三杯换位](https://barryallen903.github.io/awesome-astra-video-workflows/p/cups.html)
 
 <a id="make"></a>
 
@@ -24,3 +26,5 @@
 [三只杯子，纸团在哪](vision.md#cups) · [把碎纸拼回去](vision.md#paper) · [从画面认地标](vision.md#place) · [看笔杆猜四个字](vision.md#pen) · [无声读唇](vision.md#lips) · [看视线猜读到哪一页](vision.md#gaze) · [网球第一次落地](vision.md#bounce)
 
 [补充提示词](https://github.com/barryallen903/awesome-astra-video-workflows/issues)
+
+[可灵动作与运镜](https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme)　·　[Astra 场景与特效](https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts#readme)
