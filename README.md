@@ -60,7 +60,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-kling-4-5-preview-video-prompts/main/p/social.jpg" alt="可灵 4.5 · 动作与运镜" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><b>可灵 4.5 · 动作与运镜</b></a><br><sub>221 组作品 · 9 组官方示例</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-gpt-6.3-astra-video-prompts/main/p/social.jpg" alt="GPT-6.3 Astra · 场景与特效" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts#readme"><b>GPT-6.3 Astra · 场景与特效</b></a><br><sub>336 组提示词</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-kling-4-5-preview-video-prompts/main/p/social.jpg" alt="可灵 4.5 · 动作与运镜" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><b>可灵 4.5 · 动作与运镜</b></a><br><sub>243 组作品 · 9 组官方示例</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-gpt-6.3-astra-video-prompts/main/p/social.jpg" alt="GPT-6.3 Astra · 场景与特效" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts#readme"><b>GPT-6.3 Astra · 场景与特效</b></a><br><sub>354 组提示词</sub></td>
 </tr>
 </table>
