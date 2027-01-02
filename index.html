@@ -126,6 +126,12 @@ html[lang=en] nav{gap:18px}
 #wall .words .by{white-space:normal;overflow-wrap:anywhere}
 #wall .words .by span{display:block;margin-top:3px}
 #wall .words .by span:before{content:none}
+/* Keep the whole setup visible on narrow cards. */
+.info .by{white-space:normal;overflow-wrap:anywhere;overflow:visible;line-height:1.5}
+.info .by span{display:inline-block;max-width:100%;white-space:normal;vertical-align:top}
+.info .by .setup-hint{display:block;color:#bfc9bb;font-size:12.5px}
+.info .by .setup-hint:before{content:none}
+.info .by .setup-hint:only-child{margin-top:1px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-astra-video-workflows/","name":"Astra × 可灵、Seedance 视频提示词 · 6 组短片与 7 个观察练习","description":"猜纸团在哪只杯子，找网球第一次落地的那一帧。6 组短片提示词和 7 个自拟视频观察练习。6 films and 7 video analysis exercises.","inLanguage":["zh-CN","en"],"image":"https://barryallen903.github.io/awesome-astra-video-workflows/p/social.jpg","hasPart":[{"@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-astra-video-workflows/explore.html","name":"作品目录"},{"@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-astra-video-workflows/en.html","inLanguage":"en","name":"Shot planning and video analysis prompts"}]}</script>
 </head>
@@ -205,9 +211,64 @@ function notice(str){
  const el=$('#toast');(dlg.open?dlg:document.body).append(el);el.textContent=str;clearTimeout(toastUntil);
  toastUntil=setTimeout(()=>{el.textContent=''},1650);
 }
+const prepByPage={
+ "dance": [
+  "Higgsfield 插件和可灵",
+  "Higgsfield plugin and Kling"
+ ],
+ "bianjing": [
+  "初稿 · Blender 和 Suno",
+  "Draft for Blender and Suno"
+ ],
+ "previs": [
+  "制作三维动作预演",
+  "3D action previsualization"
+ ],
+ "peach": [
+  "反推词 · Blender 和朗读录音",
+  "Reconstruction with Blender and narration"
+ ],
+ "dad": [
+  "每幕一张首帧，另加父女合照",
+  "One opening frame per scene and a family photo"
+ ],
+ "umbrella": [
+  "需作者的 C++ 工程",
+  "Original C++ project required"
+ ],
+ "cups": [
+  "自备三杯换位视频",
+  "Your cup shuffle video"
+ ],
+ "paper": [
+  "字母标记的碎纸视频",
+  "Footage of paper pieces labeled with letters"
+ ],
+ "place": [
+  "景点视频和三个候选地名",
+  "Clip and three possible landmarks"
+ ],
+ "pen": [
+  "自录写字视频，静音遮笔尖",
+  "Muted writing clip, pen tip hidden"
+ ],
+ "lips": [
+  "本人无声中文自拍视频",
+  "Muted video of yourself speaking Chinese"
+ ],
+ "gaze": [
+  "四张排版图和朗读自拍视频",
+  "Four layouts and your reading video"
+ ],
+ "bounce": [
+  "球场侧拍视频，拍手计时",
+  "Side view of the court, clap to start"
+ ]
+};
+function prepFor(c){return prepByPage[c.page]?.[en?1:0]||''}
 function indexCards(list){
  for(const c of list){
-  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),...(c.parts||[])].join(' '));
+  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),...(prepByPage[c.page]||[]),...(c.parts||[])].join(' '));
   if(c.inline){wordRows.set(c.id,c.inline);delete c.inline}
  }
 }
@@ -550,9 +611,9 @@ function buttonFor(c,cls,text=''){
 }
 const quickInputs={
  dance:['在 Astra 里用 Higgsfield 画分格，再交给可灵。','Make the panels with Higgsfield in Astra. Animate them in Kling.'],
- bianjing:['作者初稿，配乐另用 Suno。','First draft. The score calls for Suno.'],
+ bianjing:['作者初稿用 Blender 做画面，Suno 做配乐。','The draft calls for Blender and a Suno score.'],
  previs:['这是 3D 动作预演，可用作视频参考。','A 3D movement study to use as a reference.'],
- peach:['按成片反推。换录音后记得改署名、间奏和总帧数。','Reconstructed. Adjust the credits, interlude and frame count to match your recording.'],
+ peach:['反推稿。用自己的朗读录音，按节奏调 Blender 的总帧数。','Reconstruction. Match the Blender frame count to your own voice track.'],
  dad:['做视频时，图 1 放本幕首帧，图 2 放父女合照。','For video, use the opening frame first and the family portrait second.'],
  umbrella:['要用作者的 C++ 工程。预览里还是红伞。','Requires the original C++ project. The preview shows the red umbrella.']
 };
@@ -570,12 +631,17 @@ function card(c,i){
  }
  const info=draw('div','info'),label=draw('div','label'),by=draw('div','by');
  if(c.post)by.append(link('@'+c.by,c.post));else by.append(document.createTextNode(tr(c.kind)));
- if(c.need)by.append(draw('span','',tr(c.need)));else if(c.badge)by.append(draw('span','',tr(c.badge)));
- label.append(buttonFor(c,'name',title(c)),by);info.append(label,copyBtn(c));article.append(info);
+ const prepared=quickInputs[c.page]?'':prepFor(c);
+ if(prepared){
+  const hint=draw('span','setup-hint',prepared);hint.id='setup-'+c.id;by.append(hint)
+ }else if(c.need&&!quickInputs[c.page])by.append(draw('span','',tr(c.need)));else if(c.badge&&!quickInputs[c.page])by.append(draw('span','',tr(c.badge)));
+ label.append(buttonFor(c,'name',title(c)),by);const copy=copyBtn(c);
+ if(prepared)copy.setAttribute('aria-describedby','setup-'+c.id);
+ info.append(label,copy);article.append(info);
  const hint=quickInputs[c.page];
  if(Array.isArray(hint)){
   const caption=draw('p','setup',hint[en?1:0]);caption.id='tip-'+c.page;
-  info.querySelector('.copy')?.setAttribute('aria-describedby',caption.id);article.append(caption)
+  copy.setAttribute('aria-describedby',(prepared?'setup-'+c.id+' ':'')+caption.id);article.append(caption)
  }
  if(!c.img)article.append(draw('p','',wordRows.get(c.id)?.[0]||''));
  return article
@@ -615,10 +681,14 @@ async function detail(c,from){
  meta.replaceChildren();
  if(c.post)add(link('@'+c.by,c.post));
  if(c.source&&c.source!==c.post)add(link(tr(c.kind||'原帖'),c.source));else if(c.kind)add(tr(c.kind));
- if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need)add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
+ if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need&&(!prepFor(c)||c.frameSource))add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
  const first=draw('pre'),custom=c.slot?()=>first.textContent||wordRows.get(c.id)?.[0]||words(c).then(v=>v[0]):null;
  $('#tools').replaceChildren(shareBtn(c),copyBtn(c,0,custom));main.replaceChildren();
  const sample=c.img?makeSample(c):null;
+ if(prepFor(c)){
+  const prep=draw('span','setup-hint',prepFor(c));prep.id='reader-setup';add(prep);
+  $('#tools .copy')?.setAttribute('aria-describedby',prep.id)
+ }
  if(c.note)main.append(draw('p','input-note',tr(c.note)));
  if(c.page==='dad'||c.page==='bianjing')main.append(draw('p','input-note',quickInputs[c.page][en?1:0]));
  if(c.page==='peach')main.append(draw('p','input-note',en?'Adjust sections 7, 8 and 10 for your own recording.':'请按你的录音修改第七、八、十节的间奏、署名和总帧数。'));
